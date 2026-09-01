@@ -49,7 +49,7 @@ Some of the projects I have developed:
 
 ## 📫 Connect with Me
 
-- LinkedIn: [linkedin.com/in/dariolopes](https://www.linkedin.com/in/dariolopes/)
+- LinkedIn: [linkedin.com/in/dariolopes](https://www.linkedin.com/in/dário-lopes-12545821a/)
 - GitHub: [github.com/DarioLopes070](https://github.com/DarioLopes070)
 
 <!---
